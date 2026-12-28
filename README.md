@@ -25,6 +25,15 @@ Using a fictional retail dataset across ten UK stores, this project explores ope
 - **Business analysis:** KPI development, operational cost analysis and commercial insight generation.
 - **Tableau Public and GitHub:** Project publication, documentation and analytical storytelling.
 
+## Project Files
+
+The original Tableau project files are available to download and explore:
+
+- [Tableau Prep Packaged Flow (.tflx)](tableau/store_mock_data.tflx) - Data preparation, transformation, aggregation and pivoting.
+- [Tableau Packaged Workbook (.twbx)](tableau/Beyond%20Profit%20Margins%20Store%20Viability%20Latest%20Version.twbx) - Data model, calculated fields, parameters and interactive dashboard.
+
+Tableau Prep Builder and Tableau Desktop are required to explore the respective project files.
+
 ## Key Findings
 
 - The business generates £51.79m in sales with an overall gross profit margin of 39%.
