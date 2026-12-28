@@ -62,7 +62,7 @@ Lowering the operational burden threshold to 80% highlights that five of ten sto
 
 Brighton is a good example. It sits at 83%, meaning it is not currently in an unsustainable position. However, changes in operating costs or gross profit could put greater pressure on the store over time.
 
-![Brighton selected at 83% with the threshold lowered to 70%, bringing Leeds into view at 77%](images/brighton-70-percent.png)
+![Brighton selected at 83% with the threshold lowered to 80%](images/brighton-80-percent.png)
 
 *Lowering the threshold to 80% highlights stores that are still viable but have less headroom if costs rise or gross profit falls*
 
